@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="604.8pt" height="208.8pt" viewBox="0 0 604.8 208.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 208.8 
+L 604.8 208.8 
+L 604.8 0 
+L 0 0 
+L 0 208.8 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 163.296 173.304 
+L 562.464 173.304 
+L 562.464 66.816 
+L 163.296 66.816 
+L 163.296 173.304 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 163.296 173.304 
+L 163.296 66.816 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="163.296" y="184.383687" transform="rotate(-0 163.296 184.383687)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 224.706462 173.304 
+L 224.706462 66.816 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="224.706462" y="184.383687" transform="rotate(-0 224.706462 184.383687)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 286.116923 173.304 
+L 286.116923 66.816 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="286.116923" y="184.383687" transform="rotate(-0 286.116923 184.383687)">4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 347.527385 173.304 
+L 347.527385 66.816 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="347.527385" y="184.383687" transform="rotate(-0 347.527385 184.383687)">6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 408.937846 173.304 
+L 408.937846 66.816 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="408.937846" y="184.383687" transform="rotate(-0 408.937846 184.383687)">8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 470.348308 173.304 
+L 470.348308 66.816 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="470.348308" y="184.383687" transform="rotate(-0 470.348308 184.383687)">10</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 531.758769 173.304 
+L 531.758769 66.816 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="531.758769" y="184.383687" transform="rotate(-0 531.758769 184.383687)">12</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="362.88" y="197.124312" transform="rotate(-0 362.88 197.124312)">검출 가능한 최소 고장 크기 (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="159.796" y="82.996144" transform="rotate(-0 159.796 82.996144)">LSTM 단일 모델 (seed 중앙값)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_16"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="159.796" y="110.265798" transform="rotate(-0 159.796 110.265798)">밸브 물리식</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="159.796" y="137.54014" transform="rotate(-0 159.796 137.54014)">부스팅 (GBM)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="159.796" y="164.805106" transform="rotate(-0 159.796 164.805106)">LSTM seed 8개 앙상블</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 163.296 86.654673 
+L 493.377231 86.654673 
+L 493.377231 71.656364 
+L 163.296 71.656364 
+z
+" clip-path="url(#p761102376a)" style="fill: #b4b2a9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 163.296 113.924328 
+L 464.207262 113.924328 
+L 464.207262 98.926018 
+L 163.296 98.926018 
+z
+" clip-path="url(#p761102376a)" style="fill: #b4b2a9"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 163.296 141.193982 
+L 459.601477 141.193982 
+L 459.601477 126.195672 
+L 163.296 126.195672 
+z
+" clip-path="url(#p761102376a)" style="fill: #b4b2a9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 163.296 168.463636 
+L 359.809477 168.463636 
+L 359.809477 153.465327 
+L 163.296 153.465327 
+z
+" clip-path="url(#p761102376a)" style="fill: #2a78d6"/>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 491.841969 79.155519 
+L 494.912492 79.155519 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #1f2328; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_19">
+    <defs>
+     <path id="m324c1a52f1" d="M 0 3 
+L 0 -3 
+" style="stroke: #1f2328"/>
+    </defs>
+    <g clip-path="url(#p761102376a)">
+     <use xlink:href="#m324c1a52f1" x="491.841969" y="79.155519" style="fill: #1f77b4; stroke: #1f2328"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <g clip-path="url(#p761102376a)">
+     <use xlink:href="#m324c1a52f1" x="494.912492" y="79.155519" style="fill: #1f77b4; stroke: #1f2328"/>
+    </g>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 454.995692 133.694827 
+L 464.207262 133.694827 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #1f2328; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#p761102376a)">
+     <use xlink:href="#m324c1a52f1" x="454.995692" y="133.694827" style="fill: #1f77b4; stroke: #1f2328"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p761102376a)">
+     <use xlink:href="#m324c1a52f1" x="464.207262" y="133.694827" style="fill: #1f77b4; stroke: #1f2328"/>
+    </g>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 344.456862 160.964481 
+L 375.162092 160.964481 
+" clip-path="url(#p761102376a)" style="fill: none; stroke: #1f2328; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#p761102376a)">
+     <use xlink:href="#m324c1a52f1" x="344.456862" y="160.964481" style="fill: #1f77b4; stroke: #1f2328"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <g clip-path="url(#p761102376a)">
+     <use xlink:href="#m324c1a52f1" x="375.162092" y="160.964481" style="fill: #1f77b4; stroke: #1f2328"/>
+    </g>
+   </g>
+   <g id="patch_7">
+    <path d="M 163.296 173.304 
+L 562.464 173.304 
+" style="fill: none; stroke: #d1d9e0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="502.5888" y="82.466456" transform="rotate(-0 502.5888 82.466456)">약 10.7~10.8%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="471.883569" y="109.685329" transform="rotate(-0 471.883569 109.685329)">9.8%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="471.883569" y="137.005765" transform="rotate(-0 471.883569 137.005765)">약 9.5~9.8%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="382.8384" y="164.275419" transform="rotate(-0 382.8384 164.275419)">약 5.9~6.9%</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 13px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="9.072" y="16.432438" transform="rotate(-0 9.072 16.432438)">센서 드리프트를 몇 % 크기부터 잡는가 (낮을수록 좋음)</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #59636e" x="9.072" y="31.872938" transform="rotate(-0 9.072 31.872938)">거짓 알람 1%에서 90% 검출에 닿는 고장 크기 · 평균 유량 대비 · test 구간, 합성 고장</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p761102376a">
+   <rect x="163.296" y="66.816" width="399.168" height="106.488"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -18,200 +18,220 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 145.152 173.304 
+    <path d="M 181.44 173.304 
 L 562.464 173.304 
-L 562.464 62.64 
-L 145.152 62.64 
-L 145.152 173.304 
+L 562.464 66.816 
+L 181.44 66.816 
+L 181.44 173.304 
 z
 " style="fill: none"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
-      <path d="M 145.152 173.304 
-L 145.152 62.64 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 181.44 173.304 
+L 181.44 66.816 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="145.152" y="184.383687" transform="rotate(-0 145.152 184.383687)">0</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="181.44" y="184.383687" transform="rotate(-0 181.44 184.383687)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 212.460387 173.304 
-L 212.460387 62.64 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 240.975 173.304 
+L 240.975 66.816 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="212.460387" y="184.383687" transform="rotate(-0 212.460387 184.383687)">10</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="240.975" y="184.383687" transform="rotate(-0 240.975 184.383687)">10</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 279.768774 173.304 
-L 279.768774 62.64 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 300.51 173.304 
+L 300.51 66.816 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="279.768774" y="184.383687" transform="rotate(-0 279.768774 184.383687)">20</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="300.51" y="184.383687" transform="rotate(-0 300.51 184.383687)">20</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 347.077161 173.304 
-L 347.077161 62.64 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 360.045 173.304 
+L 360.045 66.816 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="347.077161" y="184.383687" transform="rotate(-0 347.077161 184.383687)">30</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="360.045" y="184.383687" transform="rotate(-0 360.045 184.383687)">30</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 414.385548 173.304 
-L 414.385548 62.64 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 419.58 173.304 
+L 419.58 66.816 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="414.385548" y="184.383687" transform="rotate(-0 414.385548 184.383687)">40</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="419.58" y="184.383687" transform="rotate(-0 419.58 184.383687)">40</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
-      <path d="M 481.693935 173.304 
-L 481.693935 62.64 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 479.115 173.304 
+L 479.115 66.816 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_6">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="481.693935" y="184.383687" transform="rotate(-0 481.693935 184.383687)">50</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="479.115" y="184.383687" transform="rotate(-0 479.115 184.383687)">50</text>
      </g>
     </g>
     <g id="xtick_7">
      <g id="line2d_13">
-      <path d="M 549.002323 173.304 
-L 549.002323 62.64 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 538.65 173.304 
+L 538.65 66.816 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #d1d9e0; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_14"/>
      <g id="text_7">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="549.002323" y="184.383687" transform="rotate(-0 549.002323 184.383687)">60</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="538.65" y="184.383687" transform="rotate(-0 538.65 184.383687)">60</text>
      </g>
     </g>
     <g id="text_8">
-     <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="353.808" y="197.114937" transform="rotate(-0 353.808 197.114937)">성공률 (%)</text>
+     <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: middle; fill: #59636e" x="371.952" y="197.114937" transform="rotate(-0 371.952 197.114937)">성공률 (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_15"/>
      <g id="text_9">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="141.652" y="82.360219" transform="rotate(-0 141.652 82.360219)">기존 검출기</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="177.94" y="85.941676" transform="rotate(-0 177.94 85.941676)">이어받은 기준 수신기</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_16"/>
      <g id="text_10">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="141.652" y="121.812625" transform="rotate(-0 141.652 121.812625)">기존 검출기 + BAM</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="177.94" y="123.930312" transform="rotate(-0 177.94 123.930312)">대역 제한 복원한 표준 수신기</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_17"/>
      <g id="text_11">
-      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="141.652" y="161.279875" transform="rotate(-0 141.652 161.279875)">최적 검출기 (학습 없음)</text>
+      <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: end; fill: #1f2328" x="177.94" y="161.88848" transform="rotate(-0 177.94 161.88848)">순환상관 정합필터 (학습 없음)</text>
      </g>
     </g>
    </g>
    <g id="patch_3">
-    <path d="M 145.152 89.369005 
-L 232.652903 89.369005 
-L 232.652903 67.670182 
-L 145.152 67.670182 
+    <path d="M 181.44 92.536364 
+L 258.8355 92.536364 
+L 258.8355 71.656364 
+L 181.44 71.656364 
 z
-" clip-path="url(#p71e0626bf0)" style="fill: #b4b2a9"/>
+" clip-path="url(#p70b5ee6fb6)" style="fill: #b4b2a9"/>
    </g>
    <g id="patch_4">
-    <path d="M 145.152 128.821412 
-L 332.269316 128.821412 
-L 332.269316 107.122588 
-L 145.152 107.122588 
+    <path d="M 181.44 130.5 
+L 488.6406 130.5 
+L 488.6406 109.62 
+L 181.44 109.62 
 z
-" clip-path="url(#p71e0626bf0)" style="fill: #b4b2a9"/>
+" clip-path="url(#p70b5ee6fb6)" style="fill: #2a78d6"/>
    </g>
    <g id="patch_5">
-    <path d="M 145.152 168.273818 
-L 499.194116 168.273818 
-L 499.194116 146.574995 
-L 145.152 146.574995 
+    <path d="M 181.44 168.463636 
+L 494.5941 168.463636 
+L 494.5941 147.583636 
+L 181.44 147.583636 
 z
-" clip-path="url(#p71e0626bf0)" style="fill: #2a78d6"/>
+" clip-path="url(#p70b5ee6fb6)" style="fill: #2a78d6"/>
    </g>
    <g id="LineCollection_1">
-    <path d="M 227.268232 78.519594 
-L 238.710658 78.519594 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #1f2328; stroke-width: 1.2"/>
+    <path d="M 254.0727 82.096364 
+L 264.19365 82.096364 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #1f2328; stroke-width: 1.1"/>
    </g>
    <g id="line2d_18">
     <defs>
-     <path id="m7e5676bc50" d="M 0 3 
+     <path id="meb1ba452c7" d="M 0 3 
 L 0 -3 
 " style="stroke: #1f2328"/>
     </defs>
-    <g clip-path="url(#p71e0626bf0)">
-     <use xlink:href="#m7e5676bc50" x="227.268232" y="78.519594" style="fill: #1f77b4; stroke: #1f2328"/>
+    <g clip-path="url(#p70b5ee6fb6)">
+     <use xlink:href="#meb1ba452c7" x="254.0727" y="82.096364" style="fill: #1f77b4; stroke: #1f2328"/>
     </g>
    </g>
    <g id="line2d_19">
-    <g clip-path="url(#p71e0626bf0)">
-     <use xlink:href="#m7e5676bc50" x="238.710658" y="78.519594" style="fill: #1f77b4; stroke: #1f2328"/>
+    <g clip-path="url(#p70b5ee6fb6)">
+     <use xlink:href="#meb1ba452c7" x="264.19365" y="82.096364" style="fill: #1f77b4; stroke: #1f2328"/>
     </g>
    </g>
    <g id="LineCollection_2">
-    <path d="M 491.11711 157.424406 
-L 507.944206 157.424406 
-" clip-path="url(#p71e0626bf0)" style="fill: none; stroke: #1f2328; stroke-width: 1.2"/>
+    <path d="M 481.4964 120.06 
+L 496.38015 120.06 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #1f2328; stroke-width: 1.1"/>
    </g>
    <g id="line2d_20">
-    <g clip-path="url(#p71e0626bf0)">
-     <use xlink:href="#m7e5676bc50" x="491.11711" y="157.424406" style="fill: #1f77b4; stroke: #1f2328"/>
+    <g clip-path="url(#p70b5ee6fb6)">
+     <use xlink:href="#meb1ba452c7" x="481.4964" y="120.06" style="fill: #1f77b4; stroke: #1f2328"/>
     </g>
    </g>
    <g id="line2d_21">
-    <g clip-path="url(#p71e0626bf0)">
-     <use xlink:href="#m7e5676bc50" x="507.944206" y="157.424406" style="fill: #1f77b4; stroke: #1f2328"/>
+    <g clip-path="url(#p70b5ee6fb6)">
+     <use xlink:href="#meb1ba452c7" x="496.38015" y="120.06" style="fill: #1f77b4; stroke: #1f2328"/>
     </g>
    </g>
+   <g id="LineCollection_3">
+    <path d="M 487.4499 158.023636 
+L 502.33365 158.023636 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke: #1f2328; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p70b5ee6fb6)">
+     <use xlink:href="#meb1ba452c7" x="487.4499" y="158.023636" style="fill: #1f77b4; stroke: #1f2328"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#p70b5ee6fb6)">
+     <use xlink:href="#meb1ba452c7" x="502.33365" y="158.023636" style="fill: #1f77b4; stroke: #1f2328"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <path d="M 493.99875 173.304 
+L 493.99875 66.816 
+" clip-path="url(#p70b5ee6fb6)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #59636e"/>
+   </g>
    <g id="patch_6">
-    <path d="M 145.152 173.304 
+    <path d="M 181.44 173.304 
 L 562.464 173.304 
 " style="fill: none; stroke: #d1d9e0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_12">
-    <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="245.441497" y="81.77975" transform="rotate(-0 245.441497 81.77975)">13.0%</text>
+    <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="270.14715" y="85.35652" transform="rotate(-0 270.14715 85.35652)">13.0%</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="339.000155" y="121.232156" transform="rotate(-0 339.000155 121.232156)">27.8%</text>
+    <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="502.33365" y="123.320156" transform="rotate(-0 502.33365 123.320156)">51.6%</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="514.675045" y="160.684563" transform="rotate(-0 514.675045 160.684563)">52.6%</text>
+    <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="508.28715" y="161.283793" transform="rotate(-0 508.28715 161.283793)">52.6%</text>
    </g>
   </g>
   <g id="text_15">
-   <text style="font-weight: 700; font-size: 13px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="9.072" y="16.326813" transform="rotate(-0 9.072 16.326813)">−25dB 복조 성공률</text>
+   <text style="font-weight: 700; font-size: 13px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #1f2328" x="9.072" y="16.406031" transform="rotate(-0 9.072 16.406031)">−25dB 복조 성공률: 기준 수신기를 바로잡자 이론값에 닿음</text>
   </g>
   <g id="text_16">
-   <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #59636e" x="9.072" y="31.69325" transform="rotate(-0 9.072 31.69325)">SF9 · BW 250kHz · AWGN · 6000 trials · 오차 막대는 95% Wilson 신뢰구간</text>
+   <text style="font-size: 10px; font-family:-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; text-anchor: start; fill: #59636e" x="9.072" y="31.69325" transform="rotate(-0 9.072 31.69325)">SF9 · BW 250kHz · AWGN · 6000 trials · 오차 막대는 95% Wilson 신뢰구간 · 점선은 이론값 52.5%</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p71e0626bf0">
-   <rect x="145.152" y="62.64" width="417.312" height="110.664"/>
+  <clipPath id="p70b5ee6fb6">
+   <rect x="181.44" y="66.816" width="381.024" height="106.488"/>
   </clipPath>
  </defs>
 </svg>
